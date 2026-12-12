@@ -1,0 +1,6 @@
+string pickup
+string dropoff
+int32 priority
+---
+bool accepted
+int32 task_id

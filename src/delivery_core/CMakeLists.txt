@@ -11,9 +11,13 @@ ament_target_dependencies(task_publisher rclcpp delivery_interfaces)
 add_executable(mission_listener src/mission_listener.cpp)
 ament_target_dependencies(mission_listener rclcpp delivery_interfaces)
 
+add_executable(task_server src/task_server.cpp)
+ament_target_dependencies(task_server rclcpp delivery_interfaces)
+
 install(TARGETS
   task_publisher
   mission_listener
+  task_server
   DESTINATION lib/${PROJECT_NAME})
 
 ament_package()
